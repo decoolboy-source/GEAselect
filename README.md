@@ -1,6 +1,6 @@
 # GEAselect — Chọn máy nén GEA (PWA)
 
-Ứng dụng web (PWA) chọn máy nén lạnh GEA Grasso theo nhiệt độ ngưng tụ / bay hơi, tra theo model hoặc theo công suất lạnh. Chạy **offline** sau lần mở đầu tiên, có giỏ chọn
+Ứng dụng web (PWA) chọn máy nén lạnh GEA Grasso theo nhiệt độ ngưng tụ / bay hơi, tra theo model hoặc theo năng suất lạnh. Chạy **offline** sau lần mở đầu tiên, có giỏ chọn
 thiết bị và xuất phiếu yêu cầu báo giá (CSV / In-PDF / Word).
 
 - Địa chỉ: https://decoolboy-source.github.io/GEAselect/
@@ -26,7 +26,7 @@ lần đầu và điều kiện khởi động/dừng, chọn dầu, bảo quả
 
 Nguồn: GEA Product Information C_101011_19 (2025) và các brochure công khai của GEA. Không đưa
 nội dung tài liệu đánh dấu "GEA INTERNAL" (so sánh với hãng khác, số liệu chưa công bố).
-Khoá localStorage: `GEAselect:hbChecks` (checklist).
+Khóa localStorage: `GEAselect:hbChecks` (checklist).
 
 ## Cấu trúc thư mục
 
@@ -63,8 +63,8 @@ Repo GitHub `decoolboy-source/GEAselect`, GitHub Pages từ nhánh `main`, thư 
 App chạy tại `/GEAselect/` chung origin với site chính và các app khác, nên:
 
 - Service worker đăng ký tương đối `./sw.js`, scope `./`.
-- Cache tên `GEAselect-v<số>`; khi kích hoạt chỉ xoá cache có tiền tố này.
-- Khoá localStorage có tiền tố `GEAselect:`.
+- Cache tên `GEAselect-v<số>`; khi kích hoạt chỉ xóa cache có tiền tố này.
+- Khóa localStorage có tiền tố `GEAselect:`.
 - File xuất dữ liệu `GEAselect_YYYYMMDD.json` (`app: "GEAselect"`, `schemaVersion: 1`).
 
 Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong
@@ -88,5 +88,5 @@ Thêm tab **Sổ tay** (handbook.js + handbook-data.js), thanh dưới thành 3 
 
 ### 2026-11-26.1 — bản đầu `GEAselect-v1`
 
-Tách từ MCselect: chỉ dữ liệu GEA (Grasso), ẩn bước chọn hãng, đánh số lại các bước 1–5; khoá lưu trữ, cache,
+Tách từ MCselect: chỉ dữ liệu GEA (Grasso), ẩn bước chọn hãng, đánh số lại các bước 1–5; khóa lưu trữ, cache,
 file xuất dữ liệu dùng tiền tố `GEAselect`.
